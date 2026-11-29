@@ -1,6 +1,6 @@
 letra={
   titulo:"En la espera",
-  tonalidad:"",
+  tonalidad:"C",
   letra:`
 En Advi[C]ento, hay qu[G]e san[Am]ar, las her[F]idas del coraz[G]ón,
 para qu[Em]e ahí nazca el Señ[A]or. En esp[F]era,[G] en esp[Em]era, [A].
