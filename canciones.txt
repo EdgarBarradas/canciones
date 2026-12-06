@@ -3063,4 +3063,13 @@ canciones = [
         "tono_audio":"",
         "txt":"letras/despertemos_llega_cristo.txt",
       },
+      {
+        "titulo":"En familia",
+        "tiempos":["No filtrar","Ordinario"],
+        "misas":["No filtrar"],
+        "momentos":["No filtrar","Entrada","Comunión"],
+        "audio":"audios/en_familia",
+        "tono_audio":"",
+        "txt":"letras/en_familia.txt",
+      },
 ]
