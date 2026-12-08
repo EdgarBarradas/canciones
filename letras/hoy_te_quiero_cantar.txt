@@ -1,0 +1,20 @@
+letra={
+  titulo:"Hoy te quiero cantar",
+  tonalidad:"C",
+  letra:`
+Hoy te quiero cant[C]ar, hoy te quiero rezar,[A] Madre mía del ci[Dm]elo,
+si en mi alma hay dol[G]or,[F] busco apoyo en tu am[G]or,[G7] y hallo en ti mi consu[C]elo.
+
+	ESTRIBILLO
+Hoy te quiero cant[C7]ar, hoy te quiero rez[A#]ar,[C] mi plegaria es canci[F]ón.
+[F]Yo te quiero ofrec[C]er,[A] lo más bello y mej[Dm]or,[G] que hay en mi coraz[C]ón. (2)
+
+Porque tienes a Di[C]os, porque tienes a Dios,[A] Madre todo lo pu[Dm]edes,
+soy tu hijo tambi[G]én,[F] soy tu hijo tambi[G]én,[G7] y por eso me quieres.
+	ESTRIBILLO
+
+Dios te quiso eleg[C]ir, Dios te quiso elegir,[A] como puente y cam[Dm]ino,
+que une al hombre con Di[G]os,[F] que une al hombre con Di[G]os,[G7] en abrazo divino.
+	ESTRIBILLO
+`
+  };
