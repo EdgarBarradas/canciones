@@ -3072,4 +3072,13 @@ canciones = [
         "tono_audio":"",
         "txt":"letras/en_familia.txt",
       },
+      {
+        "titulo":"Hoy te quiero cantar",
+        "tiempos":["No filtrar","Ordinario","Adviento"],
+        "misas":["No filtrar","Inmaculada Concepción"],
+        "momentos":["No filtrar","Marianos"],
+        "audio":"audios/hoy_te_quiero_cantar",
+        "tono_audio":"",
+        "txt":"letras/hoy_te_quiero_cantar.txt",
+      },
 ]
