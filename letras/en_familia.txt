@@ -4,27 +4,26 @@ letra={
   letra:`
 S[E]omos los elegidos para form[A]ar un hogar de p[E]az,
 somos nueva semilla que hará dar fr[A]uto a la humanid[B]ad,
-j[A]untos construir[B]emos un mundo nu[F#m]evo, otro lug[C#m]ar,
+j[A]untos construir[B]emos un mundo nu[E]evo, otr[F#m]o lug[C#m]ar,
 d[A]onde haya más v[B]ida, más armon[A]ía y fel[B]icid[E]ad.
 
 S[E]omos la luz del mundo si camin[A]amos en unid[E]ad,
 somos sal de la tierra si nuestra v[A]ida es testimoni[B]al,
-[A]avanzando en fam[B]ilia, el mundo pr[F#m]onto podrá alcanz[C#m]ar,
-[A]unas metas más [B]altas, nuevas vict[A]orias de l[B]a verd[E]ad.
+[A]avanzando en fam[B]ilia, el mundo pr[E]onto podr[F#m]á alcanz[C#m]ar,
+[A]unas metas más [B]altas, nuevas vict[A]orias de l[B]a verd[E]ad. [E7]
 
 	ESTRIBILLO
 En fam[A]ilia caminamos hacia Di[E]os,
-en fam[A]ilia construimos la ilusi[E]ón, 
-en fam[A]ilia nos un[B]imos, en fam[F#m]ilia nos am[C#m]amos,
-en fam[A]ilia alab[F#]amos al Señ[B]or,
-en fam[A]ilia nos un[B]imos, en fam[F#m]ilia nos am[C#m]amos,
+en fam[A]ilia construimos la ilusi[E]ón, [E7]
+en fam[A]ilia nos un[B]imos, en fam[E]ilia n[F#m]os am[C#m]amos,
+en fam[A]ilia alabamos al Señ[B]or,
+en fam[A]ilia nos un[B]imos, en fam[E]ilia n[F#m]os am[C#m]amos,
 en fam[A]ilia alab[B]amos al Señ[E]or.
 
 Di[E]os está en la familia cuando ella es s[A]igno de carid[E]ad,
 y en la nueva familia ve su fut[A]uro la humanid[B]ad,
-[A]en cada hogar cristi[B]ano donde haya entr[F#m]ega sin esper[C#m]ar,
-Di[A]os hace su mor[B]ada viene a habit[A]arlo le d[B]a su p[E]az.
-
+[A]en cada hogar cristi[B]ano donde haya entr[E]ega sin [F#m]esper[C#m]ar,
+Di[A]os hace su mor[B]ada viene a habit[A]arlo le d[B]a su p[E]az. [E7]
 	ESTRIBILLO
 `
   };
