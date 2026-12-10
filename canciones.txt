@@ -3068,7 +3068,7 @@ canciones = [
         "tiempos":["No filtrar","Ordinario"],
         "misas":["No filtrar"],
         "momentos":["No filtrar","Entrada","Comunión"],
-        "audio":"audios/en_familia",
+        "audio":"audios/en_familia.mp4",
         "tono_audio":"",
         "txt":"letras/en_familia.txt",
       },
