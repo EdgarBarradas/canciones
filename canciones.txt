@@ -716,8 +716,8 @@ canciones = [
         "tiempos":["No filtrar","Adviento"],
         "misas":["No filtrar"],
         "momentos":["No filtrar","Comunión"],
-        "audio":"C",
-        "tono_audio":"audios/apresura_tu_venida.mp4",
+        "audio":"audios/apresura_tu_venida.mp4",
+        "tono_audio":"C",
         "txt":"letras/apresura_tu_venida.txt",
       },
       {
