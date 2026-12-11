@@ -3081,4 +3081,13 @@ canciones = [
         "tono_audio":"",
         "txt":"letras/hoy_te_quiero_cantar.txt",
       },
+      {
+        "titulo":"Confío",
+        "tiempos":["No filtrar","Ordinario"],
+        "misas":["No filtrar"],
+        "momentos":["No filtrar","Acción de gracias"],
+        "audio":"audios/confio.mp4",
+        "tono_audio":"G#",
+        "txt":"letras/confio.txt",
+      },
 ]
