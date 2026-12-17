@@ -23,7 +23,7 @@ ya le tr[G]aen al N[A]iño, muy lind[E]os reg[A]alos.
 	ESTRIBILLO
 
 Oro tr[E]ae Melch[A]or, inciens[E]o Gasp[A]ar,
-y olor[G]osa m[A]irra trae B[E]altaz[A]ar.
+y olor[G]osa m[A]irra el rey B[E]altas[A]ar.
 	ESTRIBILLO
 `
   };
