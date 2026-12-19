@@ -10,7 +10,7 @@ mas yo qui[A]ero que en mi v[C#m]ida, J[F#m]esús Tú puedas est[B]ar.
 	ESTRIBILLO
 Jes[E]ús, ven T[C#m]ú, [F#m]entra en mi c[A]asa de nu[B]evo,
 Jes[E]ús, ven T[C#m]ú, p[F#m]ara encend[A]er nuestro fu[B]ego. 
-Jes[A]ús,[Am] Jes[E]ús.
+Jes[A]ús, Jes[Am]ú-[E]ús.
 
 Es tu v[E]ino nuestra s[C#m]angre, que no n[F#m]os deja mor[B]ir,
 pan y v[E]ida para t[C#m]odos, prontos p[F#m]ara compart[B]ir,
@@ -27,6 +27,6 @@ todo es fi[A]esta, todo es v[C#m]ida, p[F#m]orque me has salvado T[B]ú.
 [B] [C]
 Jes[F]ús, ven T[Dm]ú, [Gm]entra en mi c[A#]asa de nu[C]evo,
 Jes[F]ús, ven T[Dm]ú, p[Gm]ara encend[A#]er nuestro fu[C]ego. 
-Jes[A#]ús,[Am#] Jes[F]ús.
+Jes[A#]ús, Jes[A#m]ú-[F]ús.
 `
   };
