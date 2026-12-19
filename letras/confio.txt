@@ -3,9 +3,9 @@ letra={
   tonalidad:"G",
   letra:`
 S[G]e de quien m[B]e he fi[Em]ado, conf[C]ío Señor en T[D]i,
-y aunque a v[C]eces parezca de pi[G]edra, conf[C]ío Señor en T[D]i,
-y aunque el c[C]orazón se pegue a la ti[G]erra, conf[C]ío en Ti, conf[D]ío en Ti,
-mi Señ[C]o-[D]or, mi Señ[C]o-[D]or. (3)
+y aunque a v[Em]eces parezca de pi[Bm]edra, conf[C]ío Señor en T[D]i,
+y aunque el c[Em]orazón se pegue a la ti[Bm]erra, conf[C]ío en Ti, conf[D]ío en Ti,
+mi Señ[C]o-[G]or, mi Señ[C]o-[G]or. (3)
 [G]
 `
   };
